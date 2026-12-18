@@ -35,15 +35,14 @@ function CodeCard() {
 <code>
 <span className={c}># building intelligent solutions</span>{'\n'}
 <span className={k}>class</span> <span className="text-accent2">Engineer</span>:{'\n'}
-{'    '}name = <span className={s}>"Arif Pohan"</span>{'\n'}
+{'    '}name = <span className={s}>"Muhammad Arif Rizki Pohan"</span>{'\n'}
 {'    '}stack = [<span className={s}>"Python"</span>, <span className={s}>"JavaScript"</span>,{'\n'}
 {'             '}<span className={s}>"Laravel"</span>]{'\n'}
 {'    '}focus = [<span className={s}>"AI Engineering"</span>,{'\n'}
 {'             '}<span className={s}>"Fullstack Development"</span>,{'\n'}
 {'             '}<span className={s}>"Data Science &amp; Analytics"</span>]{'\n'}
 {'\n'}
-{'    '}<span className={k}>def</span> <span className="text-accent2">build</span>(self, idea):{'\n'}
-{'        '}<span className={k}>return</span> idea.ship(){'\n'}
+
 </code>
           </pre>
         </div>
