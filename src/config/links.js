@@ -5,7 +5,7 @@
  *  - Placeholder values (containing USERNAME / YOUR_EMAIL) are flagged by `isPlaceholder`.
  */
 export const links = {
-  github: 'https://github.com/USERNAME',
+  github: 'https://github.com/MuhammadArifRizkiPohan',
   linkedin: 'https://www.linkedin.com/in/muhammadarifrizkipohan-/',
   email: 'arifpohan127@gmail.com',
   cv: '/Muhammad_Arif_Rizki_Pohan_CV.pdf', // put the PDF in /public with this exact name
@@ -32,8 +32,8 @@ export const projectLinks = {
 /** Optional verification URL for each certificate (null hides the link). */
 export const certificateLinks = {
   'associate-data-scientist': null,
-  'fundamental-data-science': null,
-  'intermediate-data-science': null,
+  'fresh graduate academy-data-science': null,
+  'dicoding-indonesia': null,
   'ml-learning-path': null,
 }
 

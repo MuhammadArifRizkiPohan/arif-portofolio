@@ -156,9 +156,9 @@ export const experience = [
 
 export const certifications = [
   { id: 'associate-data-scientist', title: 'Associate Data Scientist', issuer: 'BNSP / LSP BPPTIK' },
-  { id: 'fundamental-data-science', title: 'Fundamental Data Science', issuer: 'Dicoding' },
-  { id: 'intermediate-data-science', title: 'Intermediate Data Science', issuer: 'Dicoding' },
-  { id: 'ml-learning-path', title: 'Machine Learning Learning Path', issuer: 'Dicoding' },
+  { id: 'fresh graduate academy-data-science', title: 'Fresh Graduate Acedemy Data Science', issuer: 'Digitalent Scolarhsip Komdigi' },
+  { id: 'dicoding-indonesia', title: 'AI, Machine Learning, Deep Learning', issuer: 'Dicoding Indonesia' },
+  { id: 'ml-learning-path', title: 'Asah Machine Learning Learning Cohort', issuer: 'Dicoding x Accenture' },
 ]
 
 export { Sparkles }
