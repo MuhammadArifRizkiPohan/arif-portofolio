@@ -1,0 +1,56 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: 248 249 252;
+  --surface: 255 255 255;
+  --fg: 15 18 30;
+  --muted: 92 100 120;
+  --line: 15 18 30 / 0.1;
+  --accent: 124 58 237;
+  --accent2: 37 99 235;
+}
+.dark {
+  --bg: 7 7 13;
+  --surface: 16 16 28;
+  --fg: 240 242 250;
+  --muted: 151 158 180;
+  --line: 255 255 255 / 0.09;
+  --accent: 139 92 246;
+  --accent2: 59 130 246;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  body { @apply bg-bg text-fg font-sans antialiased; transition: background-color .3s, color .3s; }
+  ::selection { background: rgb(var(--accent) / 0.35); }
+  :focus-visible { outline: 2px solid rgb(var(--accent2)); outline-offset: 3px; border-radius: 6px; }
+}
+
+@layer components {
+  .container-x { @apply mx-auto w-full max-w-6xl px-5 sm:px-8; }
+  .section { @apply relative py-24 sm:py-32; }
+  .card { @apply rounded-2xl border bg-surface/70 backdrop-blur-sm; border-color: rgb(var(--line)); }
+  .glass { @apply bg-surface/60 backdrop-blur-xl; }
+  .border-line { border-color: rgb(var(--line)); }
+  .text-gradient { @apply bg-clip-text text-transparent bg-gradient-to-r from-accent2 via-accent to-fuchsia-400; }
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-xl px-5 py-3 text-sm font-semibold transition-all duration-200 active:scale-[0.97]; }
+  .btn-primary { @apply btn text-white bg-gradient-to-r from-accent2 to-accent shadow-[0_8px_30px_-8px_rgb(var(--accent)/0.7)] hover:shadow-[0_12px_40px_-8px_rgb(var(--accent)/0.9)] hover:-translate-y-0.5; }
+  .btn-ghost { @apply btn border bg-surface/50 hover:bg-surface hover:border-accent/50 hover:-translate-y-0.5; border-color: rgb(var(--line)); }
+  .chip { @apply inline-flex items-center rounded-full border px-2.5 py-1 text-xs font-medium text-muted; border-color: rgb(var(--line)); background: rgb(var(--fg) / 0.04); }
+  .input { @apply w-full rounded-xl border bg-bg/60 px-4 py-3 text-sm outline-none transition placeholder:text-muted/60 focus:border-accent focus:ring-2 focus:ring-accent/30; border-color: rgb(var(--line)); }
+}
+
+.grid-bg {
+  background-image: linear-gradient(rgb(var(--fg) / 0.045) 1px, transparent 1px), linear-gradient(90deg, rgb(var(--fg) / 0.045) 1px, transparent 1px);
+  background-size: 56px 56px;
+  mask-image: radial-gradient(ellipse at 50% 30%, #000 20%, transparent 70%);
+  -webkit-mask-image: radial-gradient(ellipse at 50% 30%, #000 20%, transparent 70%);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  body.has-cursor, body.has-cursor a, body.has-cursor button { cursor: none; }
+  body.has-cursor input, body.has-cursor textarea { cursor: text; }
+}
