@@ -11,8 +11,15 @@ export const links = {
   cv: '/Muhammad_Arif_Rizki_Pohan_CV.pdf', // put the PDF in /public with this exact name
 }
 
-/** Optional: set to a service endpoint (e.g. Formspree) to send real messages. null = demo mode. */
-export const contactEndpoint = null
+/**
+ * Contact form delivery via FormSubmit (https://formsubmit.co) — free, no account needed.
+ * Messages are emailed to `links.email`.
+ * FIRST USE: the first submission sends an "Activate Form" email to that inbox — click it once,
+ * after that every message is delivered. Set to null to switch the form back to demo mode.
+ */
+export const contactEndpoint = isPlaceholderEmail(links.email) ? null : `https://formsubmit.co/ajax/${links.email}`
+
+function isPlaceholderEmail(v) { return !v || /YOUR_EMAIL/.test(v) }
 
 /** Per-project URLs. Set to a string to show the button, or leave null to hide it. */
 export const projectLinks = {
@@ -32,3 +39,6 @@ export const certificateLinks = {
 
 export const isPlaceholder = (v) => !v || /USERNAME|YOUR_EMAIL/.test(v)
 export const mailto = () => `mailto:${links.email}`
+/** Opens Gmail's web compose window (works even when no desktop mail app is installed). */
+export const gmailCompose = (subject = '', body = '') =>
+  `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(links.email)}&su=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`

@@ -1,5 +1,5 @@
 import { Github, Linkedin, Mail } from 'lucide-react'
-import { links, mailto } from '../config/links'
+import { gmailCompose, links } from '../config/links'
 import { navItems, profile } from '../data/content'
 
 export default function Footer() {
@@ -20,7 +20,7 @@ export default function Footer() {
         <div className="flex gap-3">
           <a href={links.github} {...ext} aria-label="GitHub" className={social}><Github size={17} /></a>
           <a href={links.linkedin} {...ext} aria-label="LinkedIn" className={social}><Linkedin size={17} /></a>
-          <a href={mailto()} aria-label="Email" className={social}><Mail size={17} /></a>
+          <a href={gmailCompose()} {...ext} aria-label="Email" className={social}><Mail size={17} /></a>
         </div>
       </div>
       <p className="container-x mt-10 text-xs text-muted">© {new Date().getFullYear()} {profile.name}. All rights reserved.</p>
