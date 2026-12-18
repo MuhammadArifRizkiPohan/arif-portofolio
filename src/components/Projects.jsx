@@ -26,7 +26,7 @@ function ProjectModal({ project, onClose }) {
       <motion.div
         role="dialog" aria-modal="true" aria-labelledby="modal-title"
         initial={{ opacity: 0, y: 30, scale: 0.97 }} animate={{ opacity: 1, y: 0, scale: 1 }} exit={{ opacity: 0, y: 20, scale: 0.97 }}
-        className="relative max-h-[90vh] w-full max-w-2xl overflow-y-auto rounded-2xl border border-line bg-surface shadow-2xl"
+        className="no-scrollbar relative max-h-[90vh] w-full max-w-2xl overflow-y-auto rounded-2xl border border-line bg-surface shadow-2xl"
       >
         <div className="aspect-[16/7] overflow-hidden"><ProjectThumb art={project.art} /></div>
         <button ref={closeRef} type="button" onClick={onClose} aria-label="Close project details" className="absolute right-3 top-3 grid h-9 w-9 place-items-center rounded-full bg-black/50 text-white backdrop-blur transition hover:bg-black/70"><X size={16} /></button>

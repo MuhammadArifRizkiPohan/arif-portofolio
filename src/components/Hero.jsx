@@ -31,15 +31,16 @@ function CodeCard() {
             <span className="h-3 w-3 rounded-full bg-red-400/80" /><span className="h-3 w-3 rounded-full bg-yellow-400/80" /><span className="h-3 w-3 rounded-full bg-green-400/80" />
             <span className="ml-3 font-mono text-xs text-muted">engineer.py</span>
           </div>
-          <pre className="overflow-x-auto p-5 font-mono text-[13px] leading-7" aria-label="Python code snippet describing the developer">
+          <pre className="overflow-hidden whitespace-pre-wrap p-5 font-mono text-[13px] leading-7" aria-label="Python code snippet describing the developer">
 <code>
 <span className={c}># building intelligent solutions</span>{'\n'}
 <span className={k}>class</span> <span className="text-accent2">Engineer</span>:{'\n'}
 {'    '}name = <span className={s}>"Arif Pohan"</span>{'\n'}
-{'    '}stack = [<span className={s}>"Python"</span>, <span className={s}>"Java Script"</span>,{'\n'}
+{'    '}stack = [<span className={s}>"Python"</span>, <span className={s}>"JavaScript"</span>,{'\n'}
 {'             '}<span className={s}>"Laravel"</span>]{'\n'}
-{'    '}focus = [<span className={s}>"AI Engineering"</span>, <span className={s}>"Fullstack Development"</span>, {'\n'}
-{'             '}<span className={s}>"Data Science & Analytics"</span>]{'\n'}
+{'    '}focus = [<span className={s}>"AI Engineering"</span>,{'\n'}
+{'             '}<span className={s}>"Fullstack Development"</span>,{'\n'}
+{'             '}<span className={s}>"Data Science &amp; Analytics"</span>]{'\n'}
 {'\n'}
 {'    '}<span className={k}>def</span> <span className="text-accent2">build</span>(self, idea):{'\n'}
 {'        '}<span className={k}>return</span> idea.ship(){'\n'}
