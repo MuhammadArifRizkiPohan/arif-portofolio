@@ -11,8 +11,8 @@ export function Experience() {
         <ol className="relative ml-3 border-l border-line sm:ml-4">
           {experience.map((e, i) => (
             <li key={e.role} className="relative pb-12 pl-8 last:pb-0 sm:pl-12">
-              <span aria-hidden="true" className="absolute -left-[9px] top-1.5 grid h-[18px] w-[18px] place-items-center rounded-full bg-bg ring-2 ring-accent">
-                <span className="h-2 w-2 rounded-full bg-accent shadow-[0_0_12px_rgb(var(--accent))]" />
+              <span aria-hidden="true" className={`absolute -left-[9px] top-1.5 grid h-[18px] w-[18px] place-items-center rounded-full bg-bg ring-2 ${e.current ? 'ring-emerald-400' : 'ring-accent'}`}>
+                <span className={`h-2 w-2 rounded-full ${e.current ? 'bg-emerald-400 shadow-[0_0_12px_rgb(52_211_153)]' : 'bg-accent shadow-[0_0_12px_rgb(var(--accent))]'}`} />
               </span>
               <Reveal delay={0.05 * i}>
                 <SpotlightCard className="p-6 transition-transform duration-300 hover:-translate-y-1 hover:border-accent/40 sm:p-7">
@@ -21,9 +21,23 @@ export function Experience() {
                       <h3 className="text-xl font-semibold tracking-tight">{e.role}</h3>
                       <p className="mt-1 flex items-center gap-2 text-accent"><Briefcase size={14} /> {e.org}</p>
                     </div>
-                    {e.period && <span className="chip font-mono">{e.period}</span>}
+                    {e.period && (
+                      <span className={`chip font-mono ${e.current ? '!border-emerald-400/30 !bg-emerald-400/10 !text-emerald-600 dark:!text-emerald-400' : ''}`}>
+                        {e.period}
+                      </span>
+                    )}
                   </div>
-                  <p className="mt-4 leading-relaxed text-muted">{e.description}</p>
+                  {e.description && <p className="mt-4 leading-relaxed text-muted">{e.description}</p>}
+                  {e.points && (
+                    <ul className="mt-4 space-y-2.5 text-muted">
+                      {e.points.map((pt) => (
+                        <li key={pt} className="flex items-start gap-2.5 leading-relaxed">
+                          <span aria-hidden="true" className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-accent" />
+                          <span>{pt}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  )}
                   <div className="mt-5 flex flex-wrap gap-1.5">{e.tags.map((t) => <span key={t} className="chip">{t}</span>)}</div>
                 </SpotlightCard>
               </Reveal>

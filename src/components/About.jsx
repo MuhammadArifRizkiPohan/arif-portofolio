@@ -14,7 +14,7 @@ export default function About() {
             
             <p>  I am a Computer Science graduate from {profile.education.school}. 
             My work focuses on AI Engineering, Data Science, and Data Analytics, leveraging Python to develop machine learning models, build data-driven solutions, and transform complex datasets into meaningful insights.</p> 
-            <p>   My technical background also extends toFull-Stack Development, building web applications using Python, Node.js, Laravel, and React. 
+            <p>   My technical background also extends to Full-Stack Development, building web applications using Python, Node.js, Laravel, and React. 
             I enjoy combining data, artificial intelligence, and software engineering to create practical, scalable solutions that address real-world problems. 
             </p>
 

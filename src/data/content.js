@@ -26,10 +26,10 @@ export const navItems = [
 
 export const highlights = [
   { icon: 'GraduationCap', text: 'Computer Science graduate, Universitas Lampung' },
+  { icon: 'BarChart3', text: 'Command Center Analyst at Great Giant Foods (GGF) — operational data analytics & dashboards' },
   { icon: 'Layers', text: 'Full-stack web applications with Laravel, PHP and MySQL' },
   { icon: 'Eye', text: 'Machine Learning and Computer Vision projects in Python' },
-  { icon: 'BarChart3', text: 'Data analytics and visualization with Pandas, Power BI and Streamlit' },
-  { icon: 'Sparkles', text: 'Passion for continuous learning and emerging technology' },
+  { icon: 'Sparkles', text: 'Data analytics and visualization with Pandas, Power BI and Streamlit' },
 ]
 
 // Only verifiable figures taken from the profile information.
@@ -37,7 +37,7 @@ export const stats = [
   { value: 3.59, decimals: 2, suffix: '', label: 'GPA (out of 4.00)' },
   { value: 4, suffix: '', label: 'Featured projects' },
   { value: 4, suffix: '', label: 'Certifications' },
-  { value: 3, suffix: '', label: 'Roles & programs' },
+  { value: 4, suffix: '', label: 'Roles & programs' },
 ]
 
 export const skillCategories = ['All', 'Languages', 'Frontend', 'Backend','AI & ML', 'Data Analytics', 'Tools']
@@ -104,12 +104,16 @@ export const projects = [
 
 export const experience = [
   {
-    role: 'Full Stack Developer Intern',
-    org: 'BSPJI Palembang',
-    period: 'June 2025 – August 2025',
-    description:
-      'Developed and rebuilt an institutional service portal using Laravel and Filament. Worked on frontend development, backend functionality, database integration, administrative dashboards, testing, and maintenance.',
-    tags: ['Laravel', 'Filament', 'MySQL'],
+    role: 'Command Center Analyst (CCA)',
+    org: 'Great Giant Foods (GGF) · Central Lampung',
+    period: 'December 2026 – Present',
+    current: true,
+    points: [
+      'Monitor, collect, analyze, and validate operational data across PG3 estate operations covering 4,000 hectares through Command Center dashboards.',
+      'Identify data discrepancies, anomalies, and operational performance trends to support data accuracy, monitoring, and management decision-making.',
+      'Develop an interactive internal web dashboard for PG3 to improve operational data visualization, accessibility, and monitoring efficiency.',
+    ],
+    tags: ['Data Analytics', 'Command Center', 'Web Dashboard', 'Operational Monitoring'],
   },
   {
     role: 'Data Structure Teaching Assistant',
@@ -118,6 +122,14 @@ export const experience = [
     description:
       'Assisted students in understanding fundamental data structures and algorithms using Python, including arrays, linked lists, stacks, queues, trees, graphs, searching, and sorting.',
     tags: ['Python', 'Algorithms', 'Teaching'],
+  },
+  {
+    role: 'Full Stack Developer Intern',
+    org: 'BSPJI Palembang',
+    period: 'June 2025 – August 2025',
+    description:
+      'Developed and rebuilt an institutional service portal using Laravel and Filament. Worked on frontend development, backend functionality, database integration, administrative dashboards, testing, and maintenance.',
+    tags: ['Laravel', 'Filament', 'MySQL'],
   },
   {
     role: 'Machine Learning Project',
