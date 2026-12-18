@@ -116,28 +116,41 @@ export const experience = [
     tags: ['Data Analytics', 'Command Center', 'Web Dashboard', 'Operational Monitoring'],
   },
   {
-    role: 'Data Structure Teaching Assistant',
-    org: 'Universitas Lampung',
+    role: 'Teaching Assistant – Data Structures',
+    org: 'Universitas Lampung · Bandar Lampung',
     period: 'January 2026 – June 2026',
-    description:
-      'Assisted students in understanding fundamental data structures and algorithms using Python, including arrays, linked lists, stacks, queues, trees, graphs, searching, and sorting.',
-    tags: ['Python', 'Algorithms', 'Teaching'],
+    points: [
+      'Mentored undergraduate students in understanding and implementing core data structures in Python, including arrays, linked lists, stacks, queues, trees, and graphs.',
+      'Guided students in applying searching and sorting algorithms while strengthening their foundational programming logic.',
+      'Assisted students in troubleshooting code errors through systematic debugging during laboratory sessions.',
+      'Evaluated practical assignments and coding projects, providing constructive feedback to improve student comprehension.',
+    ],
+    tags: ['Python', 'Data Structures', 'Algorithms', 'Mentoring'],
+  },
+  {
+    role: 'Machine Learning Cohort',
+    org: 'Asah by Dicoding x Accenture · Remote',
+    period: 'June 2025 – January 2026',
+    points: [
+      'Completed an intensive 6-month Machine Learning competency program featuring structured coursework and real-world case study projects.',
+      'Developed a Customer Segmentation for Personalized Retail Marketing project applying Recency, Frequency, Monetary (RFM) analysis and clustering algorithms to identify distinct customer profiles.',
+      'Contributed to end-to-end Machine Learning model development, cluster evaluation, and actionable business interpretation of customer segments.',
+      'Built an interactive Streamlit dashboard prototype to effectively visualize and present customer segmentation insights.',
+    ],
+    tags: ['Python', 'Machine Learning', 'RFM Analysis', 'Clustering', 'Streamlit'],
   },
   {
     role: 'Full Stack Developer Intern',
-    org: 'BSPJI Palembang',
+    org: 'Balai Standardisasi dan Pelayanan Jasa Industri (BSPJI) Palembang',
     period: 'June 2025 – August 2025',
-    description:
-      'Developed and rebuilt an institutional service portal using Laravel and Filament. Worked on frontend development, backend functionality, database integration, administrative dashboards, testing, and maintenance.',
-    tags: ['Laravel', 'Filament', 'MySQL'],
-  },
-  {
-    role: 'Machine Learning Project',
-    org: 'Asah by Dicoding & Accenture',
-    period: null,
-    description:
-      'Participated in a machine learning learning program and collaborated on a customer segmentation project using RFM analysis and clustering.',
-    tags: ['Machine Learning', 'RFM', 'Clustering'],
+    points: [
+      'Developed full-stack web applications using the Laravel framework to streamline institutional operations and internal information management.',
+      'Built an administrative dashboard utilizing Filament to simplify data administration and user activity tracking.',
+      'Engineered end-to-end backend and frontend features aligned with system workflows and organizational requirements.',
+      'Designed and managed MySQL database integrations to ensure reliable data storage, retrieval, and integrity.',
+      'Conducted comprehensive testing, debugging, and system maintenance to guarantee optimal application performance.',
+    ],
+    tags: ['Laravel', 'PHP', 'Filament', 'MySQL', 'Full Stack'],
   },
 ]
 
