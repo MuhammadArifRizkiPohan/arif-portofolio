@@ -25,11 +25,26 @@ export const navItems = [
 ]
 
 export const highlights = [
-  { icon: 'GraduationCap', text: 'Computer Science graduate, Universitas Lampung' },
-  { icon: 'BarChart3', text: 'Command Center Analyst at Great Giant Foods (GGF) — operational data analytics & dashboards' },
-  { icon: 'Layers', text: 'Full-stack web applications with Laravel, PHP and MySQL' },
-  { icon: 'Eye', text: 'Machine Learning and Computer Vision projects in Python' },
-  { icon: 'Sparkles', text: 'Data analytics and visualization with Pandas, Power BI and Streamlit' },
+  {
+    icon: 'BrainCircuit',
+    title: 'AI & Machine Learning',
+    text: 'ML models, Computer Vision (YOLOv11), and LLM apps with Python & Gemini.',
+  },
+  {
+    icon: 'BarChart3',
+    title: 'Operational Analytics',
+    text: 'Command Center Analyst at Great Giant Foods monitoring 4,000 ha estate operations.',
+  },
+  {
+    icon: 'Layers',
+    title: 'Full-Stack Engineering',
+    text: 'Web apps and internal portals with Next.js, React, Laravel, and PostgreSQL.',
+  },
+  {
+    icon: 'LineChart',
+    title: 'Data Visualization & BI',
+    text: 'Interactive dashboards and insights with Pandas, Power BI, Recharts, and Streamlit.',
+  },
 ]
 
 // Only verifiable figures taken from the profile information.
