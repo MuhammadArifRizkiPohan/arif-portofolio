@@ -35,7 +35,7 @@ export const highlights = [
 // Only verifiable figures taken from the profile information.
 export const stats = [
   { value: 3.59, decimals: 2, suffix: '', label: 'GPA (out of 4.00)' },
-  { value: 4, suffix: '', label: 'Featured projects' },
+  { value: 5, suffix: '', label: 'Featured projects' },
   { value: 4, suffix: '', label: 'Certifications' },
   { value: 4, suffix: '', label: 'Roles & programs' },
 ]
@@ -61,9 +61,18 @@ export const skills = [
   { name: 'GitHub', cat: 'Tools', icon: Github },
 ]
 
-export const projectCategories = ['All Projects', 'Web Development', 'Artificial Intelligence', 'Data Science', 'Mobile Development']
+export const projectCategories = ['All Projects', 'Web Development', 'Artificial Intelligence', 'Data Science']
 
 export const projects = [
+  {
+    id: 'keuangan-pribadi',
+    title: 'Keuangan Pribadi — AI Personal Finance App',
+    description:
+      'A full-stack, mobile-first personal finance web application for tracking income, expenses, carry-over balances, and saving goals with multi-user cookie authentication and interactive Recharts analytics. Integrated with Google Gemini via Vercel AI SDK for natural-language quick transaction entry ("Catat Cepat") and automated AI financial evaluations.',
+    tech: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS', 'PostgreSQL', 'Prisma', 'Vercel AI SDK', 'Google Gemini', 'Recharts', 'Zod'],
+    categories: ['Web Development', 'Artificial Intelligence'],
+    art: 'finance',
+  },
   {
     id: 'customer-segmentation',
     title: 'Customer Segmentation for Personalized Retail Marketing',
@@ -92,13 +101,14 @@ export const projects = [
     art: 'portal',
   },
   {
-    id: 'pg3-monitoring',
-    title: 'PG3 Monitoring Application',
+    id: 'pg3-operational-portal',
+    title: 'Portal Operasional PG-3 — Estate & Irrigation Monitoring',
+    status: 'In Development',
     description:
-      'A monitoring application concept for agricultural and plantation operational activities, focusing on data visualization, monitoring, and operational reporting.',
-    tech: ['React Native', 'Expo', 'JavaScript'],
-    categories: ['Mobile Development'],
-    art: 'mobile',
+      'An internal modular web portal currently in development for Great Giant Foods (GGF) Plantation Estate 3 (PG-3) covering 4,000 hectares. The active Irrigation Monitoring module provides executive KPI summaries, P1–P5 irrigation progress & block-level drill-downs, engine & fuel (solar) monitoring with anomaly alerts, water reservoir tracking, and Excel/Google Sheets data synchronization.',
+    tech: ['Laravel 12', 'Inertia.js', 'React', 'Tailwind CSS', 'PostgreSQL', 'Recharts', 'PhpSpreadsheet'],
+    categories: ['Web Development', 'Data Science'],
+    art: 'commandcenter',
   },
 ]
 

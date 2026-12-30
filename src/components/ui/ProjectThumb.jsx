@@ -71,45 +71,109 @@ function Portal() {
   )
 }
 
-function Mobile() {
-  const bars = [30, 52, 38, 66, 48, 76, 58]
+function Finance({ gradId }) {
+  const bars = [26, 44, 34, 56, 42, 62, 48]
   return (
     <g>
-      <circle cx="90" cy="60" r="60" fill="#3b82f6" opacity=".07" />
-      <circle cx="320" cy="170" r="70" fill="#8b5cf6" opacity=".08" />
-      <rect x="140" y="8" width="120" height="216" rx="20" fill="#0b0b16" stroke="rgb(255 255 255 / .22)" strokeWidth="2" />
-      <rect x="185" y="14" width="30" height="6" rx="3" fill="rgb(255 255 255 / .15)" />
-      <rect x="152" y="32" width="96" height="34" rx="8" fill="rgb(255 255 255 / .05)" />
-      <text x="160" y="46" fontSize="6" fill="#94a3b8" fontFamily="monospace">PLANTATION OVERVIEW</text>
-      <text x="160" y="60" fontSize="12" fill="#e2e8f0" fontWeight="700" fontFamily="sans-serif">Operations</text>
-      <rect x="152" y="74" width="96" height="76" rx="8" fill="rgb(255 255 255 / .05)" />
-      {bars.map((h, i) => <rect key={i} x={160 + i * 12.5} y={142 - h * 0.8} width="8" height={h * 0.8} rx="2" fill={i === 5 ? '#8b5cf6' : '#3b82f6'} opacity=".85" />)}
-      {[0, 1].map((i) => (
+      <rect x="24" y="18" width="352" height="194" rx="12" fill="#0b0c1a" stroke="rgb(255 255 255 / .12)" />
+      {/* Top balance card */}
+      <rect x="38" y="32" width="194" height="68" rx="10" fill={`url(#${gradId})`} stroke="rgb(255 255 255 / .14)" />
+      <text x="50" y="50" fontSize="8" fill="#cbd5e1" fontFamily="monospace">SISA SALDO · WIB</text>
+      <text x="50" y="72" fontSize="16" fill="#ffffff" fontWeight="700" fontFamily="sans-serif">Rp 4.850.000</text>
+      <rect x="50" y="82" width="120" height="6" rx="3" fill="rgb(255 255 255 / .2)" />
+      <rect x="50" y="82" width="76" height="6" rx="3" fill="#34d399" />
+
+      {/* AI Catat Cepat badge */}
+      <rect x="244" y="32" width="118" height="68" rx="10" fill="rgb(139 92 246 / .12)" stroke="rgb(139 92 246 / .35)" />
+      <text x="256" y="50" fontSize="8" fill="#c4b5fd" fontFamily="monospace">✦ GEMINI AI</text>
+      <rect x="256" y="59" width="90" height="7" rx="3.5" fill="rgb(255 255 255 / .22)" />
+      <rect x="256" y="72" width="68" height="7" rx="3.5" fill="rgb(255 255 255 / .14)" />
+      <rect x="256" y="85" width="46" height="7" rx="3.5" fill="#8b5cf6" opacity=".85" />
+
+      {/* Donut chart card */}
+      <rect x="38" y="110" width="132" height="90" rx="10" fill="rgb(255 255 255 / .04)" stroke="rgb(255 255 255 / .08)" />
+      <circle cx="84" cy="155" r="24" fill="none" stroke="#3b82f6" strokeWidth="9" strokeDasharray="65 151" />
+      <circle cx="84" cy="155" r="24" fill="none" stroke="#8b5cf6" strokeWidth="9" strokeDasharray="48 151" strokeDashoffset="-65" />
+      <circle cx="84" cy="155" r="24" fill="none" stroke="#34d399" strokeWidth="9" strokeDasharray="38 151" strokeDashoffset="-113" />
+      {[0, 1, 2].map((i) => (
         <g key={i}>
-          <rect x={152 + i * 50} y="158" width="46" height="26" rx="6" fill="rgb(255 255 255 / .05)" />
-          <rect x={158 + i * 50} y="164" width="20" height="4" rx="2" fill="rgb(255 255 255 / .25)" />
-          <rect x={158 + i * 50} y="173" width="30" height="6" rx="2" fill={i ? '#22d3ee' : '#8b5cf6'} />
+          <circle cx="122" cy={140 + i * 15} r="3" fill={['#3b82f6', '#8b5cf6', '#34d399'][i]} />
+          <rect x="130" y={137 + i * 15} width="28" height="6" rx="3" fill="rgb(255 255 255 / .18)" />
         </g>
       ))}
-      <rect x="152" y="192" width="96" height="22" rx="8" fill="rgb(255 255 255 / .06)" />
-      {[0, 1, 2, 3].map((i) => <circle key={i} cx={168 + i * 21} cy="203" r="4" fill={i === 0 ? '#8b5cf6' : 'rgb(255 255 255 / .2)'} />)}
+
+      {/* Bar chart card */}
+      <rect x="180" y="110" width="182" height="90" rx="10" fill="rgb(255 255 255 / .04)" stroke="rgb(255 255 255 / .08)" />
+      <text x="192" y="126" fontSize="8" fill="#94a3b8" fontFamily="monospace">TREN PENGELUARAN</text>
+      {bars.map((h, i) => (
+        <rect key={i} x={196 + i * 22} y={190 - h} width="12" height={h} rx="3" fill={i === 5 ? '#8b5cf6' : '#3b82f6'} opacity=".85" />
+      ))}
     </g>
   )
 }
 
-const arts = { clusters: Clusters, tracking: Tracking, portal: Portal, mobile: Mobile }
+function CommandCenter() {
+  const prog = [84, 72, 91, 65, 78]
+  return (
+    <g>
+      <rect x="22" y="16" width="356" height="198" rx="10" fill="#090d16" stroke="rgb(255 255 255 / .14)" />
+      {/* Top navbar */}
+      <path d="M22 26a10 10 0 0 1 10-10h336a10 10 0 0 1 10 10v16H22z" fill="rgb(255 255 255 / .05)" />
+      <circle cx="38" cy="29" r="4" fill="#10b981" />
+      <text x="48" y="32" fontSize="8" fill="#e2e8f0" fontWeight="700" fontFamily="monospace">PORTAL OPERASIONAL PG-3 · 4,000 HA</text>
+      <rect x="306" y="23" width="60" height="12" rx="6" fill="rgb(16 185 129 / .18)" stroke="rgb(16 185 129 / .4)" />
+      <text x="315" y="31.5" fontSize="6.5" fill="#34d399" fontFamily="monospace">PostgreSQL</text>
+
+      {/* KPI row */}
+      {[
+        ['CAPAIAN SIRAM', '#10b981', '82.4%'],
+        ['ENGINE AKTIF', '#3b82f6', 'O / S / SP'],
+        ['WATER BALANCE', '#22d3ee', 'NORMAL'],
+      ].map(([lbl, col, val], i) => (
+        <g key={lbl}>
+          <rect x={34 + i * 114} y="52" width="104" height="44" rx="7" fill="rgb(255 255 255 / .04)" stroke="rgb(255 255 255 / .09)" />
+          <text x={42 + i * 114} y="65" fontSize="6.5" fill="#94a3b8" fontFamily="monospace">{lbl}</text>
+          <text x={42 + i * 114} y="85" fontSize="12" fill={col} fontWeight="700" fontFamily="monospace">{val}</text>
+        </g>
+      ))}
+
+      {/* Left: P1-P5 Irrigation progress */}
+      <rect x="34" y="106" width="186" height="96" rx="7" fill="rgb(255 255 255 / .04)" stroke="rgb(255 255 255 / .08)" />
+      <text x="44" y="120" fontSize="7" fill="#94a3b8" fontFamily="monospace">MONITOR IRIGASI · P1–P5</text>
+      {prog.map((p, i) => (
+        <g key={i}>
+          <text x="44" y={136 + i * 14} fontSize="7" fill="#cbd5e1" fontFamily="monospace">P{i + 1}</text>
+          <rect x="62" y={130 + i * 14} width="144" height="7" rx="3.5" fill="rgb(255 255 255 / .08)" />
+          <rect x="62" y={130 + i * 14} width={p * 1.44} height="7" rx="3.5" fill={i === 2 ? '#10b981' : '#3b82f6'} opacity=".85" />
+        </g>
+      ))}
+
+      {/* Right: Engine & trend sparkline */}
+      <rect x="230" y="106" width="136" height="96" rx="7" fill="rgb(255 255 255 / .04)" stroke="rgb(255 255 255 / .08)" />
+      <text x="240" y="120" fontSize="7" fill="#94a3b8" fontFamily="monospace">ENGINE &amp; SOLAR</text>
+      <path d="M240 176 L262 162 L284 168 L306 144 L328 152 L354 134" fill="none" stroke="#10b981" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M240 176 L262 162 L284 168 L306 144 L328 152 L354 134 L354 188 L240 188 Z" fill="#10b981" opacity=".12" />
+      {['#10b981', '#3b82f6', '#f59e0b', '#f43f5e'].map((c, i) => (
+        <circle key={i} cx={246 + i * 14} cy="192" r="3" fill={c} />
+      ))}
+    </g>
+  )
+}
+
+const arts = { clusters: Clusters, tracking: Tracking, portal: Portal, finance: Finance, commandcenter: CommandCenter }
 
 export default function ProjectThumb({ art, className = '' }) {
-  const Art = arts[art]
+  const Art = arts[art] || Portal
   const id = useId()
   return (
     <svg viewBox="0 0 400 230" role="img" aria-label={`${art} illustration`} className={`h-full w-full ${className}`} preserveAspectRatio="xMidYMid slice">
       <defs>
         <radialGradient id="vg"><stop offset="0" stopColor="#3b82f6" stopOpacity=".5" /><stop offset="1" stopColor="#3b82f6" stopOpacity="0" /></radialGradient>
+        <linearGradient id={`${id}-fg`} x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#2563eb" stopOpacity=".7" /><stop offset="1" stopColor="#7c3aed" stopOpacity=".7" /></linearGradient>
         <linearGradient id={id} x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#0f1024" /><stop offset="1" stopColor="#1b1040" /></linearGradient>
       </defs>
       <rect width="400" height="230" fill={`url(#${id})`} />
-      <Art />
+      <Art gradId={`${id}-fg`} />
     </svg>
   )
 }

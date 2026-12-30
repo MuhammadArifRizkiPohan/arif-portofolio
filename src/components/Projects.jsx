@@ -31,7 +31,15 @@ function ProjectModal({ project, onClose }) {
         <div className="aspect-[16/7] overflow-hidden"><ProjectThumb art={project.art} /></div>
         <button ref={closeRef} type="button" onClick={onClose} aria-label="Close project details" className="absolute right-3 top-3 grid h-9 w-9 place-items-center rounded-full bg-black/50 text-white backdrop-blur transition hover:bg-black/70"><X size={16} /></button>
         <div className="p-6 sm:p-8">
-          <div className="mb-3 flex flex-wrap gap-2">{project.categories.map((c) => <span key={c} className="chip !text-accent">{c}</span>)}</div>
+          <div className="mb-3 flex flex-wrap items-center gap-2">
+            {project.categories.map((c) => <span key={c} className="chip !text-accent">{c}</span>)}
+            {project.status && (
+              <span className="chip !border-amber-400/30 !bg-amber-400/10 !text-amber-600 dark:!text-amber-300">
+                <span className="mr-1.5 inline-block h-1.5 w-1.5 rounded-full bg-amber-400" />
+                {project.status}
+              </span>
+            )}
+          </div>
           <h3 id="modal-title" className="text-2xl font-bold tracking-tight">{project.title}</h3>
           <p className="mt-3 leading-relaxed text-muted">{project.description}</p>
           <p className="mt-6 font-mono text-xs uppercase tracking-widest text-muted">Tech stack</p>
@@ -42,7 +50,11 @@ function ProjectModal({ project, onClose }) {
             {lnk.details && <a href={lnk.details} {...ext} className="btn-ghost"><ExternalLink size={16} /> Full Details</a>}
           </div>
           {!lnk.github && !lnk.demo && !lnk.details && (
-            <p className="mt-6 text-sm text-muted">Repository and demo links will appear here once they are added to <code className="font-mono text-accent">src/config/links.js</code>.</p>
+            <p className="mt-6 text-sm text-muted">
+              {project.status
+                ? 'This internal project is currently in active development. Public repository and live demo links are not available.'
+                : <>Repository and demo links will appear here once they are added to <code className="font-mono text-accent">src/config/links.js</code>.</>}
+            </p>
           )}
         </div>
       </motion.div>
@@ -59,6 +71,15 @@ function ProjectCard({ project, onOpen }) {
         <div className="absolute left-3 top-3 flex flex-wrap gap-1.5">
           {project.categories.map((c) => <span key={c} className="rounded-full bg-black/55 px-2.5 py-1 text-[11px] font-medium text-white backdrop-blur">{c}</span>)}
         </div>
+        {project.status && (
+          <span className="absolute right-3 top-3 inline-flex items-center gap-1.5 rounded-full border border-amber-400/40 bg-black/65 px-2.5 py-1 text-[11px] font-medium text-amber-300 backdrop-blur">
+            <span className="relative flex h-1.5 w-1.5">
+              <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-amber-400 opacity-75" />
+              <span className="relative inline-flex h-1.5 w-1.5 rounded-full bg-amber-400" />
+            </span>
+            {project.status}
+          </span>
+        )}
       </div>
       <div className="flex flex-1 flex-col p-6">
         <h3 className="text-xl font-semibold leading-snug tracking-tight">{project.title}</h3>

@@ -23,10 +23,15 @@ function isPlaceholderEmail(v) { return !v || /YOUR_EMAIL/.test(v) }
 
 /** Per-project URLs. Set to a string to show the button, or leave null to hide it. */
 export const projectLinks = {
-  'customer-segmentation': { github: null, demo:null , details: null },
+  'keuangan-pribadi': {
+    github: 'https://github.com/MuhammadArifRizkiPohan/keuangan-pribadi',
+    demo: 'https://keuangan-pribadi-eight.vercel.app',
+    details: null,
+  },
+  'customer-segmentation': { github: null, demo: null, details: null },
   'visem-tracking': { github: null, demo: 'https://huggingface.co/spaces/riffhannl/sperm-motility-demo', details: null },
   'bspji-portal': { github: null, demo: 'https://web-magang.bspjipalembang-kemenperin.com/', details: null },
-  'pg3-monitoring': { github: null, demo: null, details: null },
+  'pg3-operational-portal': { github: null, demo: null, details: null },
 }
 
 /** Optional verification URL for each certificate (null hides the link). */
