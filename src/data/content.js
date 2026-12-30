@@ -134,9 +134,9 @@ export const experience = [
     period: 'December 2026 – Present',
     current: true,
     points: [
-      'Monitor, collect, analyze, and validate operational data across PG3 estate operations covering 4,000 hectares through Command Center dashboards.',
-      'Identify data discrepancies, anomalies, and operational performance trends to support data accuracy, monitoring, and management decision-making.',
-      'Develop an interactive internal web dashboard for PG3 to improve operational data visualization, accessibility, and monitoring efficiency.',
+      'Monitor, collect, analyze, and validate operational data exported from SAP into Excel to support PG-3 estate operations monitoring.',
+      'Identify data discrepancies, anomalies, and operational performance trends to support data accuracy and management decision-making.',
+      'Develop Portal Operasional PG-3, an internal analytics dashboard that processes SAP-exported Excel data using Laravel, React, JavaScript, and PostgreSQL, providing centralized data management and interactive visualizations.'
     ],
     tags: ['Data Analytics', 'Command Center', 'Web Dashboard', 'Operational Monitoring'],
   },
