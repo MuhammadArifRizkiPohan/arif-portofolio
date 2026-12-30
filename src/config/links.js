@@ -28,7 +28,7 @@ export const projectLinks = {
     demo: 'https://keuangan-pribadi-eight.vercel.app',
     details: null,
   },
-  'customer-segmentation': { github: null, demo: null, details: null },
+  'customer-segmentation': { github: null, demo:'https://customer-segmentation-rfm-a2gkxx67vtiubuuyy8kkzj.streamlit.app/', details: null },
   'visem-tracking': { github: null, demo: 'https://huggingface.co/spaces/riffhannl/sperm-motility-demo', details: null },
   'bspji-portal': { github: null, demo: 'https://web-magang.bspjipalembang-kemenperin.com/', details: null },
   'pg3-operational-portal': { github: null, demo: null, details: null },
